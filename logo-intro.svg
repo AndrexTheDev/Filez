@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1280" role="img" aria-labelledby="title desc">
+  <title id="title">Filez – animiertes App-Intro</title>
+  <desc id="desc">Ein grüner Download-Pfeil erscheint in einem dunklen, aufklappenden Dateipaket.</desc>
+  <defs>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#252c38"/><stop offset="1" stop-color="#080b11"/></linearGradient>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="11" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <style>
+      .panel{fill:url(#panel);stroke:#111720;stroke-width:8}.edge{fill:none;stroke:#303846;stroke-width:4;opacity:.72}
+      .piece{fill:#f5f7f9;stroke:#dce1e5;stroke-width:2;transform-box:fill-box;transform-origin:center;animation:unfold 780ms cubic-bezier(.2,.8,.2,1) both}
+      .side{fill:#d5dbe1}.arrow{fill:#57e51c;animation:drop 650ms 360ms cubic-bezier(.2,.8,.2,1) both;transform-box:fill-box;transform-origin:center}
+      .p1{animation-delay:90ms}.p2{animation-delay:160ms}.p3{animation-delay:230ms}.p4{animation-delay:300ms}.p5{animation-delay:370ms}.p6{animation-delay:440ms}.p7{animation-delay:510ms}.p8{animation-delay:580ms}
+      @keyframes unfold{0%{opacity:0;transform:translateY(45px) scale(.72) rotate(-8deg)}70%{opacity:1;transform:translateY(-5px) scale(1.04) rotate(1deg)}100%{opacity:1;transform:translateY(0) scale(1) rotate(0)}}
+      @keyframes drop{0%{opacity:0;transform:translateY(-28px) scale(.72)}75%{opacity:1;transform:translateY(5px) scale(1.08)}100%{opacity:1;transform:translateY(0) scale(1)}}
+      @media(prefers-reduced-motion:reduce){.piece,.arrow{animation:none;opacity:1;transform:none}}
+    </style>
+  </defs>
+  <rect width="720" height="1280" fill="#080b11"/>
+  <rect class="panel" x="18" y="185" width="684" height="880" rx="112"/>
+  <rect class="edge" x="35" y="202" width="650" height="846" rx="96"/>
+  <!-- acht helle, separate Paketflächen formen das Filez-Würfelzeichen -->
+  <g class="piece p1"><path d="M104 445 276 386 276 518 104 578Z"/><path class="side" d="M276 386 360 352 360 485 276 518Z"/></g>
+  <g class="piece p2"><path d="M360 352 444 386 444 518 360 485Z"/><path class="side" d="M444 386 616 445 616 578 444 518Z"/></g>
+  <g class="piece p3"><path d="M104 635 232 592 232 858 104 819Z"/><path class="side" d="M232 592 250 586 250 865 232 858Z"/></g>
+  <g class="piece p4"><path d="M488 586 616 635 616 819 488 858Z"/><path class="side" d="M470 592 488 586 488 858 470 865Z"/></g>
+  <g class="piece p5"><path d="M250 894 360 930 360 1017 250 980Z"/><path class="side" d="M360 930 470 894 470 980 360 1017Z"/></g>
+  <!-- kleine innere Kanten setzen die charakteristischen Kerben -->
+  <g class="piece p6"><path d="M190 422 232 408 232 467 190 481Z"/></g>
+  <g class="piece p7"><path d="M488 408 530 422 530 481 488 467Z"/></g>
+  <path class="arrow" filter="url(#glow)" d="M345 574h30v65l29-23 17 19-61 63-61-63 17-19 29 23z"/>
+</svg>

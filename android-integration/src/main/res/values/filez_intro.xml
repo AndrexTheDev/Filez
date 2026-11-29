@@ -1,0 +1,4 @@
+<resources>
+    <color name="filez_intro_background">#080B11</color>
+    <string name="filez_intro_description">Filez wird gestartet</string>
+</resources>
